@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruta de Aprendizaje: De Cero a Director de IA</title>
+    <!-- Cargamos Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cargamos Font Awesome para los íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Un pequeño estilo extra para la fuente y los botones */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Estilo para el botón de copiar */
+        .copy-btn {
+            transition: all 0.2s ease-in-out;
+        }
+        .copy-btn:hover {
+            background-color: #4f46e5; /* indigo-600 */
+        }
+        .copy-btn.copied {
+            background-color: #22c55e; /* green-500 */
+        }
+        /* Estilos para el prompt de código */
+        pre[class*="language-"] {
+            padding: 1.25rem 1rem;
+            border-radius: 0.5rem;
+            background-color: #1f2937; /* gray-800 */
+            color: #f9fafb; /* gray-50 */
+            overflow-x: auto;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Encabezado -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-3xl md:text-4xl font-bold text-center text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-600">
+                Ruta: De Cero a Director de IA 🚀
+            </h1>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Introducción -->
+        <section class="text-center mb-12 max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold mb-4">¡Qué tal, veci!</h2>
+            <p class="text-lg text-gray-700">
+                Bienvenido a la ruta de aprendizaje completa. Vamos a unir la práctica con la estrategia. Empezaremos con "victorias rápidas" y terminaremos construyendo una mini-aplicación para su propio proyecto. ¡Vamos a darle!
+            </p>
+        </section>
+
+        <!-- La Ruta de Aprendizaje (Timeline) -->
+        <div class="relative max-w-3xl mx-auto">
+            <!-- La línea vertical del timeline -->
+            <div class="absolute left-4 top-5 w-0.5 h-full bg-gray-300" aria-hidden="true"></div>
+
+            <!-- ETAPA 1 -->
+            <div class="relative mb-12">
+                <div class="absolute left-4 top-5 -ml-2 w-4 h-4 rounded-full bg-blue-500 border-4 border-white" aria-hidden="true"></div>
+                <div class="ml-12 pl-4">
+                    <span class="text-sm font-semibold text-blue-600 uppercase">Etapa 1</span>
+                    <h3 class="text-3xl font-bold mt-1">El Calentamiento (El "Cacharreo")</h3>
+                    <p class="text-gray-600 mt-2"><strong>Objetivo:</strong> Obtener resultados tangibles en minutos. Aquí construimos la confianza y vemos el poder de la IA.</p>
+                    
+                    <!-- Caso 1.1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">Caso 1: El que busca "Camello" (CV Pro)</h4>
+                        <p class="mt-2"><strong>El Reto:</strong> Necesitas una hoja de vida (CV) que impresione, rápido.</p>
+                        
+                        <p class="font-semibold mt-4">Práctica 1.1 (El PDF Elegante):</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Actúa como un reclutador experto. Genera mi hoja de vida profesional en formato LaTeX. Quiero un diseño moderno (usa la clase `moderncv`). Mi nombre es [Tu Nombre] y mi perfil es [Tu perfil, ej: 'Financiero bilingüe...']. Mi experiencia es [Tu último camello] y mi educación es [Tu U y título].</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                        <p class="mt-2 text-blue-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">Dale al botón de "Preview" y mira cómo se crea un PDF perfecto.</span></p>
+
+                        <p class="font-semibold mt-4">Práctica 1.2 (La Página Web):</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Ahora, crea una página web HTML de una sola página para mi CV. Usa Tailwind CSS para que se vea moderna y funcione en celulares. Incluye secciones para 'Perfil', 'Experiencia' y 'Contacto'.</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                         <p class="mt-2 text-blue-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">¡"Preview" de nuevo! Ya tienes un perfil web.</span></p>
+                    </div>
+
+                    <!-- Caso 2.1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">Caso 2: El/La del Emprendimiento</h4>
+                        <p class="mt-2"><strong>El Reto:</strong> Lanzar tu emprendimiento y necesitas una página para captar clientes ¡YA!</p>
+                        <p class="font-semibold mt-4">Práctica 2.1 (La Creación):</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Genera una 'Landing Page' en HTML con Tailwind CSS para mi emprendimiento llamado 'Aromas de la Sabana' (vende café especial de Cundinamarca). La página debe tener un encabezado atractivo, una sección 'Sobre Nosotros', 3 tarjetas de 'Nuestros Cafés' (ej: Geisha, Caturra) y un formulario de contacto. Usa colores tierra (marrones y verdes).</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                        <p class="mt-2 text-blue-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">¡"Preview"! Ya tienes la vitrina de tu negocio.</span></p>
+                    </div>
+
+                    <!-- Caso 3.1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">Caso 3: El/La de la "Ofi" o la "U"</h4>
+                        <p class="mt-2"><strong>El Reto:</strong> Hacer que una capacitación o una sesión de estudio deje de ser aburrida.</p>
+                        <p class="font-semibold mt-4">Práctica 3.1 (El Quiz Interactivo):</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Crea un quiz interactivo en HTML, CSS y JavaScript (todo en un solo archivo). El tema es 'Cultura General de Bogotá'. Debe tener 3 preguntas de opción múltiple (ej: ¿Cuál es el plato típico?). Debe tener un botón para 'Verificar Respuestas' y mostrar un puntaje final.</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                        <p class="mt-2 text-blue-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">¡"Preview" y a jugar!</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETAPA 2 -->
+            <div class="relative mb-12">
+                <div class="absolute left-4 top-5 -ml-2 w-4 h-4 rounded-full bg-blue-500 border-4 border-white" aria-hidden="true"></div>
+                <div class="ml-12 pl-4">
+                    <span class="text-sm font-semibold text-blue-600 uppercase">Etapa 2</span>
+                    <h3 class="text-3xl font-bold mt-1">La "Sala de Máquinas"</h3>
+                    <p class="text-gray-600 mt-2"><strong>Objetivo:</strong> Entender *cómo* funciona esto para saber *qué* pedirle.</p>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">La Charla (El "Cómo")</h4>
+                        <p class="mt-2">¿Saben qué es lo más 'pro' de esta tecnología? Que no es una sola IA. Es una estrategia de <strong>'integración'</strong>. Es como una tienda que no cultiva nada, pero vende las mejores frutas de todos lados.</p>
+                        <ul class="list-disc list-inside mt-4 space-y-2">
+                            <li><strong>Para el Texto (`Magic Write`):</strong> Usan OpenAI (GPT-4). ¡Por eso nos entendemos tan bien!</li>
+                            <li><strong>Para las Imágenes (`Magic Media`):</strong> Usan Stable Diffusion y se aliaron con Leonardo.Ai.</li>
+                            <li><strong>Para el Video (`Texto a Video`):</strong> Usan la tecnología de Runway.</li>
+                        </ul>
+                        <p class="font-bold text-gray-900 mt-4"><strong>Conclusión Clave:</strong> La 'magia' de la IA de Canva fue **integrar** las mejores IAs en un solo **flujo de trabajo** fácil de usar. ¡Eso es estrategia, mi gente!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETAPA 3 -->
+            <div class="relative mb-12">
+                <div class="absolute left-4 top-5 -ml-2 w-4 h-4 rounded-full bg-blue-500 border-4 border-white" aria-hidden="true"></div>
+                <div class="ml-12 pl-4">
+                    <span class="text-sm font-semibold text-blue-600 uppercase">Etapa 3</span>
+                    <h3 class="text-3xl font-bold mt-1">El "Vecindario" (La Competencia)</h3>
+                    <p class="text-gray-600 mt-2"><strong>Objetivo:</strong> Entender tu lugar en el mundo. Saber cuándo usar esta herramienta y cuándo usar otra.</p>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">La Comparativa</h4>
+                        <p class="mt-2">Uno no monta una tienda de empanadas sin mirar al de la esquina. Lo mismo pasa aquí:</p>
+                        <ol class="list-decimal list-inside mt-4 space-y-2">
+                            <li><strong>Adobe Firefly:</strong> El 'profesional' de los diseñadores (Photoshop). Pelea: <strong>Control Profesional (Adobe) vs. Velocidad (Canva)</strong>.</li>
+                            <li><strong>Microsoft Designer:</strong> El 'compañero de la ofi' (Word, PowerPoint). Pelea: <strong>Ecosistema (Microsoft) vs. Plataforma Abierta (Canva)</strong>.</li>
+                        </ol>
+                        <p class="font-bold text-gray-900 mt-4"><strong>Nuestro Lugar:</strong> Somos la herramienta para el *no-diseñador*: el emprendedor, el estudiante, el de mercadeo. El que necesita resultados ¡ya! y que se vean 'melos'.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETAPA 4 -->
+            <div class="relative mb-12">
+                <div class="absolute left-4 top-5 -ml-2 w-4 h-4 rounded-full bg-blue-500 border-4 border-white" aria-hidden="true"></div>
+                <div class="ml-12 pl-4">
+                    <span class="text-sm font-semibold text-blue-600 uppercase">Etapa 4</span>
+                    <h3 class="text-3xl font-bold mt-1">Nivel 2 - El Flujo de Trabajo "Pro"</h3>
+                    <p class="text-gray-600 mt-2"><strong>Objetivo:</strong> Dejar de ser *usuarios* y volvernos *directores*. Aquí combinamos la práctica con la estrategia.</p>
+
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">Práctica 4.1: El "Copywriter"</h4>
+                        <p class="mt-2"><strong>El Reto:</strong> Crear el contenido de marketing para tu negocio.</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Actúa como un experto en marketing digital para el público de Bogotá. Genera 5 ideas de posts para Instagram para mi emprendimiento de [Tu Negocio, ej: 'postres artesanales']. Para cada idea, dame un 'copy' (texto) persuasivo que use un tono cercano (puedes usar 'veci') y un llamado a lación claro.</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">Práctica 4.2: El "Transformador"</h4>
+                        <p class="mt-2"><strong>El Reto:</strong> Modificar nuestro trabajo anterior sin empezar de cero.</p>
+                        <p class="mt-2"><i class="fas fa-info-circle text-blue-500"></i> <span class="font-semibold">Paso 1:</span> ¡Asegúrate de tener la Landing Page de la Etapa 1 en el editor!</p>
+                        <p class="font-semibold mt-4">Paso 2 (El Prompt de Iteración):</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>¡Genial! Ahora toma esa misma página HTML de 'Aromas de la Sabana' que acabas de crear y transfórmala. Quiero que conviertas la sección de 'tarjetas de Nuestros Cafés' en una sección de 'Testimonios' con 3 testimonios de clientes (inventa los nombres y testimonios).</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                        <p class="mt-2 text-blue-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">¡"Preview"! Mira cómo la IA *editó* el código.</span></p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border border-gray-200">
+                        <h4 class="font-bold text-xl text-indigo-700">Práctica 4.3: El "Creador de Apps"</h4>
+                        <p class="mt-2"><strong>El Reto:</strong> Añadir funcionalidad real a nuestra página.</p>
+                         <p class="mt-2"><i class="fas fa-info-circle text-blue-500"></i> <span class="font-semibold">Paso 1:</span> ¡Seguimos en la misma página HTML!</p>
+                        <p class="font-semibold mt-4">Paso 2 (El Prompt de Código):</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>¡Perfecto! Ahora, al final de esa misma página, añade una calculadora interactiva simple usando JavaScript. Que le pregunte al usuario 'cuántas libras de café quiere' y le dé un precio estimado (asume que cada libra vale 25.000 COP). ¡Haz que funcione!</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                        <p class="mt-2 text-blue-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">¡"Preview"! Ahora tu página no solo es bonita, es *interactiva*.</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETAPA 5 -->
+            <div class="relative mb-12">
+                <div class="absolute left-4 top-5 -ml-2 w-4 h-4 rounded-full bg-green-500 border-4 border-white" aria-hidden="true"></div>
+                <div class="ml-12 pl-4">
+                    <span class="text-sm font-semibold text-green-600 uppercase">Etapa 5</span>
+                    <h3 class="text-3xl font-bold mt-1">¡El Reto Final! - Tu Propia Mini-App</h3>
+                    <p class="text-gray-600 mt-2"><strong>Objetivo:</strong> Consolidar todo el aprendizaje. Vas a dirigir a la IA para crear una herramienta 100% tuya.</p>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg mt-6 border-2 border-green-500">
+                        <h4 class="font-bold text-xl text-green-700">Tu Misión: Un "Cotizador de Servicios"</h4>
+                        
+                        <p class="font-semibold mt-4">Paso 1: La Lluvia de Ideas (El "Copywriter")</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Actúa como mi socio estratégico. Voy a crear un 'cotizador de servicios' para mi negocio de [Tu servicio, ej: 'consultoría en marketing']. Genera un texto breve (un título y dos párrafos) que explique por qué es importante cotizar y qué beneficios ofrece mi servicio.</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+
+                        <p class="font-semibold mt-4">Paso 2: La Estructura y Diseño (El `Magic Design`)</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>Ahora, crea una página web HTML con Tailwind CSS para este cotizador.
+1. Usa el título y los párrafos que acabas de generar en la parte de arriba.
+2. Debajo, crea un formulario interactivo que tenga el título 'Cotiza tu Proyecto Aquí'.</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+
+                        <p class="font-semibold mt-4">Paso 3: La Lógica y Funcionalidad (El `Canva Code`)</p>
+                        <div class="prompt-container mt-2">
+<pre class="language-text"><code>¡Excelente! Ahora añade el CSS y JavaScript necesario a esa página para que el formulario sea funcional.
+1. El formulario debe pedir [Input 1, ej: 'Número de Horas'] y [Input 2, ej: 'Tipo de Servicio' (un dropdown con 2 opciones)].
+2. Debe tener un botón 'Calcular'.
+3. Al hacer clic, debe mostrar un 'Precio Estimado' en un <div> debajo del botón (invéntate una fórmula simple).</code></pre>
+                            <button class="copy-btn" title="Copiar Prompt">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                        <p class="mt-2 text-green-600 font-semibold"><i class="fas fa-arrow-right"></i> <span class="font-normal text-gray-700">¡"Preview"! Acabas de crear una herramienta funcional y personalizada.</span></p>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fin del Timeline -->
+
+    </main>
+
+    <!-- Conclusión / Footer -->
+    <footer class="bg-gray-800 text-white mt-16 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">¡Lo lograste, veci! 🥳</h2>
+            <p class="text-lg max-w-2xl mx-auto text-gray-300">
+                Pasaste de ser un espectador a ser un <strong>director de orquesta</strong>. La IA es el 'copiloto', el 'parcero'. Pero tú eres el que maneja. Ustedes ya no son solo usuarios; el *prompt* es su batuta.
+            </p>
+            <p class="text-2xl font-bold mt-8 text-white animate-pulse">
+                ¡A CREAR SE DIJO!
+            </p>
+        </div>
+    </footer>
+
+    <!-- Estilos para el botón de copiar y el prompt -->
+    <style>
+        .prompt-container {
+            position: relative;
+        }
+        .copy-btn {
+            position: absolute;
+            top: 0.75rem; /* 12px */
+            right: 0.75rem; /* 12px */
+            background-color: #4338ca; /* indigo-700 */
+            color: white;
+            border: none;
+            border-radius: 0.375rem; /* 6px */
+            padding: 0.5rem 0.75rem; /* 8px 12px */
+            cursor: pointer;
+            font-size: 0.875rem; /* 14px */
+            opacity: 0.8;
+            transition: all 0.2s ease-in-out;
+        }
+        .prompt-container:hover .copy-btn {
+            opacity: 1;
+        }
+        .copy-btn:hover {
+            background-color: #3730a3; /* indigo-800 */
+            transform: scale(1.05);
+        }
+        .copy-btn.copied {
+            background-color: #16a34a; /* green-600 */
+        }
+        pre[class*="language-"] {
+            padding: 1rem;
+            padding-right: 4.5rem; /* Espacio para el botón */
+        }
+    </style>
+
+    <!-- Script para los botones de copiar -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const allCopyButtons = document.querySelectorAll('.copy-btn');
+
+            allCopyButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Encontrar el tag <pre> más cercano
+                    const preTag = button.closest('.prompt-container').querySelector('pre');
+                    const textToCopy = preTag.querySelector('code').innerText;
+
+                    // Usar document.execCommand para máxima compatibilidad en iframes
+                    const tempTextArea = document.createElement('textarea');
+                    tempTextArea.value = textToCopy;
+                    document.body.appendChild(tempTextArea);
+                    tempTextArea.select();
+                    try {
+                        document.execCommand('copy');
+                        // Feedback visual
+                        const originalContent = button.innerHTML;
+                        button.innerHTML = '<i class="fas fa-check"></i> ¡Copiado!';
+                        button.classList.add('copied');
+                        
+                        setTimeout(() => {
+                            button.innerHTML = originalContent;
+                            button.classList.remove('copied');
+                        }, 2000); // Revertir después de 2 segundos
+
+                    } catch (err) {
+                        console.error('Falló la copia al portapapeles: ', err);
+                        // No podemos usar alert()
+                        button.innerHTML = 'Error';
+                        setTimeout(() => {
+                            button.innerHTML = originalContent;
+                        }, 2000);
+                    }
+                    document.body.removeChild(tempTextArea);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
+
